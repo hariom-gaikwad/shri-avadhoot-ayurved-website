@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Base Styles ===== */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply min-h-screen overflow-x-hidden;
+  }
+
+  /* Custom selection color */
+  ::selection {
+    @apply bg-deepGreen-200 text-deepGreen-900;
+  }
+
+  ::-moz-selection {
+    @apply bg-deepGreen-200 text-deepGreen-900;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-cream;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-deepGreen-400 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-deepGreen-600;
+  }
+
+  /* Firefox scrollbar */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #66bb6a #fff8e1;
+  }
+}
+
+/* ===== Component Styles ===== */
+@layer components {
+  /* Ayurvedic section divider */
+  .section-divider {
+    @apply w-24 h-1 bg-gradient-to-r from-deepGreen-600 via-gold-500 to-deepGreen-600 mx-auto rounded-full;
+  }
+
+  /* Section container */
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24;
+  }
+
+  /* Heading styles */
+  .heading-primary {
+    @apply text-3xl md:text-4xl lg:text-5xl font-bold text-deepGreen-900 font-poppins;
+  }
+
+  .heading-secondary {
+    @apply text-2xl md:text-3xl font-semibold text-deepGreen-800 font-poppins;
+  }
+
+  .heading-marathi {
+    @apply text-lg md:text-xl font-devanagari text-deepGreen-700 font-medium;
+  }
+
+  /* Card styles */
+  .card-ayurved {
+    @apply bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-deepGreen-50;
+  }
+
+  .card-ayurved:hover {
+    @apply -translate-y-1;
+  }
+
+  /* Button styles */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-deepGreen-700 text-white font-semibold rounded-full 
+           hover:bg-deepGreen-800 active:bg-deepGreen-900 transition-all duration-300 
+           shadow-lg hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-deepGreen-500 focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-gold-500 text-deepGreen-900 font-semibold rounded-full 
+           hover:bg-gold-600 active:bg-gold-700 transition-all duration-300 
+           shadow-lg hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-gold-400 focus:ring-offset-2;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-deepGreen-700 text-deepGreen-700 font-semibold rounded-full 
+           hover:bg-deepGreen-700 hover:text-white transition-all duration-300 
+           focus:outline-none focus:ring-2 focus:ring-deepGreen-500 focus:ring-offset-2;
+  }
+
+  .btn-whatsapp {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 text-white font-semibold rounded-full 
+           hover:bg-green-600 active:bg-green-700 transition-all duration-300 
+           shadow-lg hover:shadow-xl;
+  }
+
+  /* Gradient text */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-deepGreen-700 via-deepGreen-600 to-deepGreen-500;
+  }
+
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-gold-700 via-gold-600 to-gold-500;
+  }
+
+  /* Decorative leaf border */
+  .leaf-border-top {
+    @apply border-t-4 border-deepGreen-500;
+    border-image: linear-gradient(to right, #1b5e20, #4caf50, #fdd835, #4caf50, #1b5e20) 1;
+  }
+
+  /* Glass morphism */
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20;
+  }
+
+  /* Overlay for hero sections */
+  .overlay-dark {
+    @apply absolute inset-0 bg-deepGreen-900/60;
+  }
+
+  .overlay-gradient {
+    background: linear-gradient(
+      to bottom,
+      rgba(27, 94, 32, 0.8) 0%,
+      rgba(27, 94, 32, 0.4) 50%,
+      rgba(27, 94, 32, 0.8) 100%
+    );
+  }
+}
+
+/* ===== Utility Styles ===== */
+@layer utilities {
+  /* Hide scrollbar utility */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Ayurvedic decorative dot pattern */
+  .dot-pattern {
+    background-image: radial-gradient(#2e7d32 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  /* Text balance for headings */
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Responsive aspect ratios */
+  .aspect-ayurved {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* ===== Animation for scroll-triggered elements ===== */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
