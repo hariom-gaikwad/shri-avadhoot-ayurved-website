@@ -131,6 +131,7 @@ export const en: Translations = {
         description:
           'A supervised classical procedure aimed at eliminating excess Kapha dosha from the upper respiratory and digestive tracts.',
         benefits: ['Kapha balance', 'Respiratory support', 'Doctor supervised'],
+        image: '/images/therapies/vamana.jpg',
       },
       {
         id: 'virechana',
@@ -139,6 +140,7 @@ export const en: Translations = {
         description:
           'A controlled herbal purgation procedure to help clear excess Pitta dosha and support digestive and liver balance.',
         benefits: ['Pitta balance', 'Digestive support', 'Skin wellness'],
+        image: '/images/therapies/virechana.jpg',
       },
       {
         id: 'basti',
@@ -155,6 +157,7 @@ export const en: Translations = {
         description:
           'Nasal administration of medicated oils or herbal preparations for wellness of the head, sinuses, and neck region.',
         benefits: ['Sinus comfort', 'Head & neck care', 'Clarity'],
+        image: '/images/therapies/nasya.jpg',
       },
       {
         id: 'raktamokshana',
@@ -163,6 +166,7 @@ export const en: Translations = {
         description:
           'A specialised classical procedure advised selectively by the physician for specific skin and localized inflammatory conditions.',
         benefits: ['Rakta cleansing', 'Skin care', 'Selective indication'],
+        image: '/images/therapies/raktamokshana.jpg',
       },
     ],
     ksharTitle: 'Kshar Sutra Therapy',
@@ -176,66 +180,143 @@ export const en: Translations = {
     brochureTitle: 'Additional Panchakarma & Ayurvedic Therapies',
     brochureSubtitle:
       'Classical preparatory, localised oil-retention, and fomentation procedures offered after doctor consultation',
+    procedureLabel: 'Method',
+    focusLabel: 'Traditional Focus',
     brochureTherapies: [
       {
-        name: 'Snehana / Abhyanga & Swedana',
-        marathiName: 'स्नेहन / अभ्यंग / स्वेदन',
-        description:
-          'Medicated herbal oil massage (Abhyanga) followed by herbal steam bath (Swedana) as preparatory Panchakarma care and for stiffness and relaxation.',
+        name: 'Snehana / Abhyanga (Body Massage)',
+        marathiName: 'स्नेहन / अभ्यंग',
+        procedure:
+          'Full-body massage with warm medicated herbal oils (approx. 30–45 minutes) to help nourish skin and support circulation.',
+        focus: 'Supports relief from skin dryness, body aches, fatigue, and sleeplessness.',
+        image: '/images/therapies/snehana-abhyanga.jpg',
       },
       {
-        name: 'Shirodhara & Netratarpanam',
-        marathiName: 'शिरोधारा / नेत्रतर्पण',
-        description:
-          'Continuous gentle pouring of warm medicated oil, milk, or buttermilk on the forehead (Shirodhara), and classical medicated ghee eye-care (Netratarpanam).',
+        name: 'Swedana (Medicated Steam Bath)',
+        marathiName: 'स्वेदन',
+        procedure:
+          'Herbal decoction steam given in a steam chamber after oil/ghee application so medicated oils are absorbed well.',
+        focus: 'Supports relief from joint/muscle stiffness, heaviness, and serves as preparatory Panchakarma care.',
+        image: '/images/therapies/swedana.jpg',
       },
       {
-        name: 'Janubasti, Shirobasti & Shiropichu',
-        marathiName: 'जानुबस्ती / शिरोबस्ती / शिरोपिचु',
-        description:
-          'Warm medicated oil retention over the knee joint (Janubasti) and head/scalp oil retention or oil-soaked cotton pad (Shirobasti / Shiropichu).',
+        name: 'Shirodhara',
+        marathiName: 'शिरोधारा',
+        procedure:
+          'Continuous gentle pouring of warm medicated oil, decoction, milk (Kshiradhara), or buttermilk (Takradhara) over the forehead (typically 7 days).',
+        focus: 'Supports relaxation, sleep quality, stress balance, and hair/scalp care.',
+        image: '/images/therapies/shirodhara.jpg',
       },
       {
-        name: 'Manya Basti, Prishthabasti & Pichu',
-        marathiName: 'मन्याबस्ती / पृष्ठबस्ती / पिचु',
-        description:
-          'Localised warm medicated oil retention or Pichu over the neck (Manya) and upper/mid back (Prishtha) regions.',
+        name: 'Netratarpanam',
+        marathiName: 'नेत्रतर्पणम्',
+        procedure:
+          'Holding lukewarm medicated ghee gently around the eyes inside a herbal dough ring or eye-cup.',
+        focus: 'Supports comfort from eye strain, redness, watering, and eye tiredness.',
+        image: '/images/therapies/netratarpanam.jpg',
       },
       {
-        name: 'Katibasti, Katipichu & Udvartanam',
-        marathiName: 'कटीबस्ती / कटीपिचु / उद्वर्तनम्',
-        description:
-          'Warm medicated oil retention/Pichu over the lower back (Katibasti) and invigorating dry herbal powder massage (Udvartanam).',
+        name: 'Janubasti',
+        marathiName: 'जानुबस्ती',
+        procedure:
+          'Retaining warm medicated oil or herbal decoction over the knee joint inside a dough ring.',
+        focus: 'Supports knee strength, local circulation, and comfort in knee stiffness or joint discomfort.',
+        image: '/images/therapies/janubasti.jpg',
       },
       {
-        name: 'Patrapinda, Churna & Shashtikshali Pindaswedana',
-        marathiName: 'पत्रपिंड / चूर्ण / षष्टिकशाली पिंडस्वेदन',
-        description:
-          'Warm herbal bolus fomentation using medicinal leaves, herbal powders, or medicated rice-milk pouches for joint and muscle comfort.',
+        name: 'Shirobasti / Shiropichu',
+        marathiName: 'शिरोबस्ती / शिरोपिचु',
+        procedure:
+          'Keeping medicated oil in contact with the scalp using a Shirobasti cap or oil-soaked cotton pad (Pichu).',
+        focus: 'Supports relief from mental stress, irritability, headaches, and scalp wellness.',
+        image: '/images/therapies/shirobasti.jpg',
       },
       {
-        name: 'Shirolepanam & Karnapuranam',
-        marathiName: 'शिरोलेपनम् / कर्णपूरण',
-        description:
-          'Classical scalp herbal paste application (Shirolepanam) and gentle warm medicated ear-oil instillation (Karnapuranam).',
+        name: 'Manya Basti / Pichu',
+        marathiName: 'मन्याबस्ती / पिचु',
+        procedure:
+          'Applying warm medicated oil in a dough ring or cotton pad over the neck region, followed by gentle massage and steam.',
+        focus: 'Supportive care for neck pain, neck stiffness, and cervical spondylitis.',
+        image: '/images/therapies/manya-basti.jpg',
       },
       {
-        name: 'Kshiradhuma & Mukhalepanam',
-        marathiName: 'क्षीरधूम / मुखलेपनम्',
-        description:
-          'Medicated milk-steam therapy (Kshiradhuma) and traditional herbal facial paste application (Mukhalepanam).',
+        name: 'Prishthabasti / Prishthapichu',
+        marathiName: 'पृष्ठबस्ती / पृष्ठपिचु',
+        procedure:
+          'Retaining warm medicated oil in a dough ring over the back, followed by soothing massage and herbal steam.',
+        focus: 'Supports back comfort, spinal flexibility, and muscle strength.',
+        image: '/images/therapies/prishthabasti.jpg',
       },
       {
-        name: 'Yonidhavana, Dhupana & Yonipichu',
+        name: 'Katibasti / Katipichu',
+        marathiName: 'कटीबस्ती / कटीपिचु',
+        procedure:
+          'Retaining warm medicated oil over the lower back (lumbar region) followed by gentle massage and steam.',
+        focus: 'Supportive care for lower back pain, lumbar strain, and work-related back discomfort.',
+        image: '/images/therapies/katibasti.jpg',
+      },
+      {
+        name: 'Udvartanam',
+        marathiName: 'उद्वर्तनम्',
+        procedure:
+          'Full-body dry or paste massage using herbal powders (ubtan).',
+        focus: 'Supports skin radiance, circulation, and healthy weight management.',
+        image: '/images/therapies/udvartanam.jpg',
+      },
+      {
+        name: 'Yonidhavana / Dhupana / Yonipichu',
         marathiName: 'योनीधावन / धूपन / योनीपिचु',
-        description:
-          'Classical Ayurvedic women’s wellness hygiene and medicated oil-pad procedures advised after clinical evaluation.',
+        procedure:
+          'Cleansing wash with herbal decoction and placement of a sterile medicated oil-soaked Pichu after doctor evaluation.',
+        focus: 'Supportive women’s local hygiene and comfort care.',
+      },
+      {
+        name: 'Patrapindaswedana',
+        marathiName: 'पत्रपिंडस्वेदन',
+        procedure:
+          'Medicinal leaves tied in a cloth bolus, warmed in medicated oil, and used for rhythmic massage and steam.',
+        focus: 'Supports comfort in Vata-related stiffness and joint tightness.',
+        image: '/images/therapies/patrapindaswedana.jpg',
+      },
+      {
+        name: 'Churnapindaswedana',
+        marathiName: 'चूर्णपिंडस्वेदन',
+        procedure:
+          'Herbal powders processed in oil, tied in a cloth bolus, dipped in warm oil for massage and steam.',
+        focus: 'Supportive care for joint pain and localized stiffness.',
+        image: '/images/therapies/churnapindaswedana.jpg',
+      },
+      {
+        name: 'Shashtikshali Pindaswedana',
+        marathiName: 'षष्टिकशाली पिंडस्वेदन',
+        procedure:
+          'Medicated rice cooked in herbal decoction and cow’s milk, tied in boluses, and applied warmly after oil massage.',
+        focus: 'Supportive nourishment for degenerative joint changes and physical weakness.',
+        image: '/images/therapies/shashtikshali.jpg',
+      },
+      {
+        name: 'Shirolepanam',
+        marathiName: 'शिरोलेपनम्',
+        procedure:
+          'Applying a herbal powder paste processed with medicated decoction onto the scalp.',
+        focus: 'Supports scalp health, dandruff care, and hair nourishment.',
+        image: '/images/therapies/shirolepanam.jpg',
+      },
+      {
+        name: 'Karnapuranam',
+        marathiName: 'कर्णपूरण',
+        procedure:
+          'Instilling lukewarm medicated oil gently into the ear canal under supervision.',
+        focus: 'Supports comfort in earache and ear-ringing sensations.',
+        image: '/images/therapies/karnapuranam.jpg',
       },
       {
         name: 'Detoxification & Garbhadhan Purva Chikitsa',
         marathiName: 'डिटॉक्सीफिकेशन / गर्भधान पूर्व चिकित्सा',
-        description:
-          'Doctor-guided Panchakarma cleansing routines and pre-conception wellness counselling.',
+        procedure:
+          'Abhyanga, Swedana, and Prakriti-based decoction/oil Basti routines, plus personalised pre-conception wellness guidance.',
+        focus: 'Supports natural toxin elimination, cycle balance, and pre-conception readiness.',
+        image: '/images/therapies/detoxification.jpg',
       },
     ],
     otherTitle: 'Other Services & Wellness Care',

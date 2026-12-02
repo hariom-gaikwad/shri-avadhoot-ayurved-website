@@ -95,6 +95,7 @@ export interface Translations {
       subtitle: string;
       description: string;
       benefits: string[];
+      image?: string;
     }[];
     ksharTitle: string;
     ksharSubtitle: string;
@@ -103,7 +104,15 @@ export interface Translations {
     ksharTags: string[];
     brochureTitle: string;
     brochureSubtitle: string;
-    brochureTherapies: { name: string; marathiName: string; description: string }[];
+    procedureLabel: string;
+    focusLabel: string;
+    brochureTherapies: {
+      name: string;
+      marathiName: string;
+      procedure: string;
+      focus: string;
+      image?: string;
+    }[];
     otherTitle: string;
     otherSubtitle: string;
     otherTreatments: { id: string; title: string; description: string }[];

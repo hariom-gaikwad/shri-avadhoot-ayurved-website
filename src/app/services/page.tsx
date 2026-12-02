@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 import SectionHeading from '@/components/SectionHeading';
 import BookAppointmentButton from '@/components/BookAppointmentButton';
@@ -110,8 +111,20 @@ export default function ServicesPage() {
                 whileInView="visible"
                 viewport={{ once: true, margin: '-40px' }}
                 variants={fadeUp}
-                className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 p-6 border border-green-100 flex flex-col"
+                className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden border border-green-100 flex flex-col"
               >
+                {card.image && (
+                  <div className="relative h-44 w-full bg-green-50 overflow-hidden">
+                    <Image
+                      src={card.image}
+                      alt={card.name}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className="object-cover"
+                    />
+                  </div>
+                )}
+                <div className="p-6 flex flex-col flex-grow">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="w-14 h-14 rounded-full bg-green-50 flex items-center justify-center shrink-0">
                     {panchakarmaIconMap[card.id] || panchakarmaIconMap.vamana}
@@ -145,6 +158,7 @@ export default function ServicesPage() {
                     ))}
                   </div>
                 </div>
+                </div>
               </motion.div>
             ))}
           </div>
@@ -168,22 +182,43 @@ export default function ServicesPage() {
                 whileInView="visible"
                 viewport={{ once: true, margin: '-40px' }}
                 variants={fadeUp}
-                className="bg-[#FFFDE7] rounded-2xl p-6 border border-green-100 shadow-sm hover:shadow-md transition-shadow"
+                className="bg-[#FFFDE7] rounded-2xl overflow-hidden border border-green-100 shadow-sm hover:shadow-md transition-shadow flex flex-col"
               >
-                <div className="flex items-start gap-3 mb-2">
-                  <FaLeaf className="text-green-700 mt-1 shrink-0" aria-hidden="true" />
-                  <div>
-                    <h3 className="text-base font-bold text-green-900 leading-snug">
-                      {therapy.name}
-                    </h3>
-                    <p className="text-xs text-amber-800 font-medium mt-0.5">
-                      {therapy.marathiName}
-                    </p>
+                {therapy.image ? (
+                  <div className="relative h-44 w-full bg-green-50 overflow-hidden">
+                    <Image
+                      src={therapy.image}
+                      alt={therapy.name}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className="object-cover"
+                    />
                   </div>
+                ) : (
+                  <div className="h-24 w-full bg-gradient-to-r from-green-50 to-amber-50 flex items-center justify-center border-b border-green-100">
+                    <FaLeaf className="text-3xl text-green-700" aria-hidden="true" />
+                  </div>
+                )}
+                <div className="p-5 flex-grow flex flex-col">
+                  <h3 className="text-base font-bold text-green-900 leading-snug">
+                    {therapy.name}
+                  </h3>
+                  <p className="text-xs text-amber-800 font-medium mt-0.5 mb-3">
+                    {therapy.marathiName}
+                  </p>
+                  <p className="text-gray-700 text-sm leading-relaxed mb-2">
+                    <span className="font-semibold text-green-900">
+                      {t.services.procedureLabel}:{' '}
+                    </span>
+                    {therapy.procedure}
+                  </p>
+                  <p className="text-gray-700 text-sm leading-relaxed mt-auto pt-2 border-t border-green-100/80">
+                    <span className="font-semibold text-green-900">
+                      {t.services.focusLabel}:{' '}
+                    </span>
+                    {therapy.focus}
+                  </p>
                 </div>
-                <p className="text-gray-700 text-sm leading-relaxed mt-2">
-                  {therapy.description}
-                </p>
               </motion.div>
             ))}
           </div>

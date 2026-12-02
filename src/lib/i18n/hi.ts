@@ -139,6 +139,7 @@ export const hi: Translations = {
         subtitle: 'दोष निष्कासन प्रक्रिया',
         description: 'श्वसन और पाचन तंत्र से बढ़े हुए कफ दोष को संतुलित करने हेतु चिकित्सकीय देखरेख में की जाने वाली प्रक्रिया।',
         benefits: ['कफ संतुलन', 'श्वसन सहायता', 'चिकित्सकीय देखरेख'],
+        image: '/images/therapies/vamana.jpg',
       },
       {
         id: 'virechana',
@@ -146,6 +147,7 @@ export const hi: Translations = {
         subtitle: 'पित्त शुद्धिकरण',
         description: 'पाचन तंत्र व यकृत से अतिरिक्त पित्त दोष को निकालने हेतु नियंत्रित हर्बल प्रक्रिया।',
         benefits: ['पित्त संतुलन', 'पाचन सहायता', 'त्वचा स्वास्थ्य'],
+        image: '/images/therapies/virechana.jpg',
       },
       {
         id: 'basti',
@@ -160,6 +162,7 @@ export const hi: Translations = {
         subtitle: 'नासाद्वार चिकित्सा',
         description: 'सिर, साइनस और गर्दन के स्वास्थ्य के लिए नाक द्वारा औषधीय तेल या चूर्ण देने की प्रक्रिया।',
         benefits: ['साइनस राहत', 'सिर व गर्दन देखभाल', 'मानसिक स्पष्टता'],
+        image: '/images/therapies/nasya.jpg',
       },
       {
         id: 'raktamokshana',
@@ -167,6 +170,7 @@ export const hi: Translations = {
         subtitle: 'रक्त शुद्धिकरण',
         description: 'विशिष्ट त्वचा एवं स्थानीय सूजन संबंधी स्थितियों में केवल चिकित्सक की सलाह से की जाने वाली प्रक्रिया।',
         benefits: ['रक्त शुद्धि', 'त्वचा देखभाल', 'चयनित उपयोग'],
+        image: '/images/therapies/raktamokshana.jpg',
       },
     ],
     ksharTitle: 'क्षारसूत्र चिकित्सा (Kshar Sutra)',
@@ -180,66 +184,140 @@ export const hi: Translations = {
     brochureTitle: 'अन्य पंचकर्म एवं आयुर्वेदिक चिकित्सा पद्धतियां',
     brochureSubtitle:
       'चिकित्सकीय परामर्श के बाद दी जाने वाली शास्त्रीय पूर्वकर्म, बस्ती एवं स्वेदन प्रक्रियाएं',
+    procedureLabel: 'विधि',
+    focusLabel: 'पारंपरिक लाभ',
     brochureTherapies: [
       {
-        name: 'स्नेहन / अभ्यंग और स्वेदन',
-        marathiName: 'Snehana / Abhyanga / Swedana',
-        description:
-          'औषधीय तेल से मालिश (अभ्यंग) और औषधीय काढ़े की भाप (स्वेदन) — पूर्वकर्म एवं शरीर की जकड़न व थकान में सहायक।',
+        name: 'स्नेहन / अभ्यंग (Body Massage)',
+        marathiName: 'Snehana / Abhyanga',
+        procedure:
+          'औषधीय तेल से पूरे शरीर की मालिश (लगभग 30–45 मिनट) की जाती है, जिससे रक्त संचार व त्वचा पोषण में सहायता मिलती है।',
+        focus: 'त्वचा का रूखापन, नींद की कमी, शरीर दर्द और थकान में सहायक।',
+        image: '/images/therapies/snehana-abhyanga.jpg',
       },
       {
-        name: 'शिरोधारा और नेत्रतर्पण',
-        marathiName: 'Shirodhara / Netratarpanam',
-        description:
-          'माथे पर औषधीय तेल, दूध या छाछ की धीमी धारा (शिरोधारा) तथा आंखों के चारों ओर औषधीय घृत का प्रयोग (नेत्रतर्पण)।',
+        name: 'स्वेदन (Medicated Steam Bath)',
+        marathiName: 'Swedana',
+        procedure:
+          'स्वेदन चैंबर में औषधीय काढ़े की भाप दी जाती है जिससे मालिश किया गया तेल त्वचा में अच्छी तरह अवशोषित होता है।',
+        focus: 'जोड़ों व मांसपेशियों की जकड़न, भारीपन और पंचकर्म के पूर्वकर्म में सहायक।',
+        image: '/images/therapies/swedana.jpg',
       },
       {
-        name: 'जानुबस्ती, शिरोबस्ती व शिरोपिचु',
-        marathiName: 'Janubasti / Shirobasti / Shiropichu',
-        description:
-          'घुटनों पर औषधीय तेल धारण (जानुबस्ती) तथा सिर पर तेल धारण या पिचु चिकित्सा (शिरोबस्ती / शिरोपिचु)।',
+        name: 'शिरोधारा',
+        marathiName: 'Shirodhara',
+        procedure:
+          'माथे पर गुनगुने औषधीय तेल, काढ़े, दूध या छाछ की धीमी धारा लगातार छोड़ी जाती है (सामान्यतः 7 दिन)।',
+        focus: 'मानसिक तनाव, अनिद्रा, विश्राम और बालों की देखभाल में सहायक।',
+        image: '/images/therapies/shirodhara.jpg',
       },
       {
-        name: 'मन्याबस्ती, पृष्ठबस्ती व पिचु',
-        marathiName: 'Manya Basti / Prishthabasti / Pichu',
-        description:
-          'गर्दन (मन्या) और पीठ (पृष्ठ) के भाग पर औषधीय तेल धारण या पिचु एवं हल्की भाप।',
+        name: 'नेत्रतर्पणम्',
+        marathiName: 'Netratarpanam',
+        procedure:
+          'आंखों के चारों ओर आटे की पाळ बनाकर गुनगुना औषधीय घी आंखों के संपर्क में रखा जाता है।',
+        focus: 'आंखों की थकान, जलन, लाली और पानी आने में सहायक।',
+        image: '/images/therapies/netratarpanam.jpg',
       },
       {
-        name: 'कटीबस्ती, कटीपिचु व उद्वर्तनम्',
-        marathiName: 'Katibasti / Katipichu / Udvartanam',
-        description:
-          'कमर के भाग पर औषधीय तेल धारण (कटीबस्ती / कटीपिचु) और औषधीय चूर्ण से मालिश (उद्वर्तनम्)।',
+        name: 'जानुबस्ती',
+        marathiName: 'Janubasti',
+        procedure:
+          'घुटने के चारों ओर आटे की पाळ बनाकर आवश्यकतानुसार औषधीय तेल या काढ़ा रखा जाता है।',
+        focus: 'घुटनों की जकड़न, स्थानीय रक्त संचार और जोड़ों के आराम में सहायक।',
+        image: '/images/therapies/janubasti.jpg',
       },
       {
-        name: 'पत्रपिंड, चूर्ण व षष्टिकशाली पिंडस्वेदन',
-        marathiName: 'Patrapinda / Churna / Shashtikshali Pindaswedana',
-        description:
-          'औषधीय पत्तों, चूर्ण या दूध में पके चावल की पोटली से की जाने वाली स्वेदन व मालिश चिकित्सा।',
+        name: 'शिरोबस्ती / शिरोपिचु',
+        marathiName: 'Shirobasti / Shiropichu',
+        procedure:
+          'सिर पर यंत्र या रुई के फाहे (पिचु) द्वारा औषधीय तेल धारण किया जाता है।',
+        focus: 'मानसिक तनाव, चिड़चिड़ापन, सिरदर्द और सिर की देखभाल में सहायक।',
+        image: '/images/therapies/shirobasti.jpg',
       },
       {
-        name: 'शिरोलेपनम् और कर्णपूरण',
-        marathiName: 'Shirolepanam / Karnapuranam',
-        description:
-          'सिर पर औषधीय चूर्ण का लेप (शिरोलेपनम्) और कान में गुनगुना औषधीय तेल डालने की विधि (कर्णपूरण)।',
+        name: 'मन्याबस्ती / पिचु',
+        marathiName: 'Manya Basti / Pichu',
+        procedure:
+          'गर्दन पर पाळ या पिचु द्वारा गुनगुना औषधीय तेल रखकर हल्की मालिश व भाप दी जाती है।',
+        focus: 'गर्दन दर्द, जकड़न और सर्वाइकल स्पॉन्डिलाइटिस में सहायक।',
+        image: '/images/therapies/manya-basti.jpg',
       },
       {
-        name: 'क्षीरधूम और मुखलेपनम्',
-        marathiName: 'Kshiradhuma / Mukhalepanam',
-        description:
-          'औषधीय दूध की भाप द्वारा चिकित्सा (क्षीरधूम) और पारंपरिक हर्बल मुखलेप (मुखलेपनम्)।',
+        name: 'पृष्ठबस्ती / पृष्ठपिचु',
+        marathiName: 'Prishthabasti / Prishthapichu',
+        procedure:
+          'पीठ पर पाळ बनाकर औषधीय तेल रखा जाता है और उसके बाद हल्की मालिश व भाप दी जाती है।',
+        focus: 'पीठ के आराम, रीढ़ के लचीलेपन और मांसपेशियों की मजबूती में सहायक।',
+        image: '/images/therapies/prishthabasti.jpg',
       },
       {
-        name: 'योनीधावन, धूपन और योनीपिचु',
+        name: 'कटीबस्ती / कटीपिचु',
+        marathiName: 'Katibasti / Katipichu',
+        procedure:
+          'कमर के भाग पर पाळ द्वारा औषधीय तेल रखकर मालिश और भाप दी जाती है।',
+        focus: 'कमर दर्द और काम के तनाव से होने वाले पीठ दर्द में सहायक।',
+        image: '/images/therapies/katibasti.jpg',
+      },
+      {
+        name: 'उद्वर्तनम्',
+        marathiName: 'Udvartanam',
+        procedure: 'औषधीय चूर्ण या उबटन से पूरे शरीर की मालिश की जाती है।',
+        focus: 'त्वचा की चमक और वजन प्रबंधन में सहायक।',
+        image: '/images/therapies/udvartanam.jpg',
+      },
+      {
+        name: 'योनीधावन / धूपन / योनीपिचु',
         marathiName: 'Yonidhavana / Dhupana / Yonipichu',
-        description:
-          'चिकित्सकीय जांच के बाद महिलाओं के स्वास्थ्य हेतु अपनाई जाने वाली शास्त्रीय स्थानीय प्रक्रियाएं।',
+        procedure:
+          'चिकित्सकीय जांच के बाद औषधीय काढ़े से धावन और औषधीय तेल का पिचु प्रयोग किया जाता है।',
+        focus: 'महिलाओं की स्थानीय स्वच्छता व आराम में सहायक।',
       },
       {
-        name: 'डिटॉक्सीफिकेशन और गर्भधान पूर्व चिकित्सा',
+        name: 'पत्रपिंडस्वेदन',
+        marathiName: 'Patrapindaswedana',
+        procedure:
+          'औषधीय पत्तों की पोटली बनाकर गुनगुने तेल में डुबोकर मालिश और भाप दी जाती है।',
+        focus: 'वात संबंधी जकड़न और जोड़ों के आराम में सहायक।',
+        image: '/images/therapies/patrapindaswedana.jpg',
+      },
+      {
+        name: 'चूर्णपिंडस्वेदन',
+        marathiName: 'Churnapindaswedana',
+        procedure:
+          'औषधीय चूर्ण की पोटली को गुनगुने तेल में डुबोकर मालिश व भाप दी जाती है।',
+        focus: 'जोड़ों के दर्द और स्थानीय जकड़न में सहायक।',
+        image: '/images/therapies/churnapindaswedana.jpg',
+      },
+      {
+        name: 'षष्टिकशाली पिंडस्वेदन',
+        marathiName: 'Shashtikshali Pindaswedana',
+        procedure:
+          'औषधीय चावल को काढ़े व दूध में पकाकर पोटली बनाई जाती है और तेल मालिश के बाद उपयोग किया जाता है।',
+        focus: 'जोड़ों की कमजोरी और शारीरिक दुर्बलता में पोषक सहायक।',
+        image: '/images/therapies/shashtikshali.jpg',
+      },
+      {
+        name: 'शिरोलेपनम्',
+        marathiName: 'Shirolepanam',
+        procedure: 'औषधीय चूर्ण को काढ़े में मिलाकर सिर पर लेप लगाया जाता है।',
+        focus: 'रूसी, बालों का झड़ना और सिर की त्वचा की देखभाल में सहायक।',
+        image: '/images/therapies/shirolepanam.jpg',
+      },
+      {
+        name: 'कर्णपूरण',
+        marathiName: 'Karnapuranam',
+        procedure: 'चिकित्सकीय देखरेख में कान में गुनगुना औषधीय तेल डाला जाता है।',
+        focus: 'कान दर्द और कान में आवाज आने जैसी समस्याओं में सहायक।',
+        image: '/images/therapies/karnapuranam.jpg',
+      },
+      {
+        name: 'डिटॉक्सीफिकेशन व गर्भधान पूर्व चिकित्सा',
         marathiName: 'Detoxification / Garbhadhan Purva Chikitsa',
-        description:
-          'प्रकृति अनुसार शुद्धिकरण प्रक्रिया और गर्भधारण से पूर्व स्वास्थ्य हेतु आयुर्वेदिक परामर्श।',
+        procedure:
+          'अभ्यंग, स्वेदन और प्रकृति अनुसार काढ़े व तेल की बस्ती, तथा गर्भधारण पूर्व स्वास्थ्य मार्गदर्शन।',
+        focus: 'शरीर के विषद्रव्यों के निष्कासन और पूर्व-गर्भधारण स्वास्थ्य में सहायक।',
+        image: '/images/therapies/detoxification.jpg',
       },
     ],
     otherTitle: 'अन्य सेवाएं व स्वास्थ्य मार्गदर्शन',
