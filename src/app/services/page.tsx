@@ -21,6 +21,8 @@ import {
   FaCut,
   FaAppleAlt,
   FaBone,
+  FaFire,
+  FaChild,
 } from 'react-icons/fa';
 import { MdSelfImprovement } from 'react-icons/md';
 
@@ -39,6 +41,8 @@ const otherIconMap: Record<string, React.ReactNode> = {
   'stress-sleep': <FaBrain className="text-3xl text-green-700" aria-hidden="true" />,
   'skin-hair': <FaSpa className="text-3xl text-green-700" aria-hidden="true" />,
   'joint-digestive': <FaBone className="text-3xl text-green-700" aria-hidden="true" />,
+  'agnikarma-viddhakarma': <FaFire className="text-3xl text-green-700" aria-hidden="true" />,
+  'garbhasanskar-wellness': <FaChild className="text-3xl text-green-700" aria-hidden="true" />,
 };
 
 const fadeUp = {

@@ -33,7 +33,7 @@ export const viewport: Viewport = {
 const defaultTitle =
   "Shri Avadhoot Ayurved Clinic & Panchakarma Center | Ayurvedic Doctor in Nashik";
 const defaultDescription =
-  "Dr. Bhushan Bhure (B.A.M.S.) offers Ayurvedic consultations and Panchakarma in Nashik at Dindori Road & Gangapur Road. Prevention is better than cure.";
+  "Dr. Bhushan Bhure (Ayurvedacharya, B.A.M.S.) offers Ayurvedic consultations and Panchakarma in Nashik at Dindori Road & Gangapur Road. Prevention is better than cure.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

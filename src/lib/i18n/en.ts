@@ -9,7 +9,7 @@ export const en: Translations = {
     tagline: 'Prevention is better than cure',
     taglineSecondary: 'रोकथाम इलाज से बेहतर है',
     description:
-      'Providing authentic Ayurvedic consultations and Panchakarma therapies under the guidance of Dr. Bhushan Bhure (B.A.M.S.). Focused on prevention, lifestyle balance, and holistic wellness.',
+      'Providing authentic Ayurvedic consultations and Panchakarma therapies under the guidance of Dr. Bhushan Bhure (Ayurvedacharya, B.A.M.S.). Focused on prevention, lifestyle balance, and holistic wellness.',
     disclaimerLabel: 'Medical Disclaimer:',
     disclaimerText:
       'The information on this website is for awareness only and is not a substitute for medical advice. Please consult the doctor before starting any treatment. Results vary from person to person.',
@@ -65,7 +65,7 @@ export const en: Translations = {
     whyChooseItems: [
       {
         title: 'Qualified Ayurvedic Physician',
-        desc: 'Consultations led by Dr. Bhushan Bhure (B.A.M.S.) with classical Ayurvedic training.',
+        desc: 'Consultations led by Dr. Bhushan Bhure (Ayurvedacharya, B.A.M.S.) with classical Ayurvedic training.',
       },
       {
         title: 'Authentic Panchakarma in Nashik',
@@ -96,14 +96,14 @@ export const en: Translations = {
   about: {
     heroEyebrow: 'About the Doctor',
     heroTitle: 'Dr. Bhushan Bhure',
-    heroQuals: 'B.A.M.S.',
+    heroQuals: 'Ayurvedacharya (B.A.M.S.)',
     registrationLabel: 'Registration No:',
     experienceLabel: 'Experience:',
-    experienceValue: '[YEARS OF EXPERIENCE - to be confirmed by the doctor]',
-    bioIntro: 'Dr. Bhushan Bhure — B.A.M.S.',
+    experienceValue: '19 Years',
+    bioIntro: 'Dr. Bhushan Bhure — Ayurvedacharya (B.A.M.S.).',
     bioPlaceholder: '[DOCTOR BIO - to be confirmed by the doctor]',
     qualifications: [
-      { title: 'B.A.M.S.', desc: 'Bachelor of Ayurvedic Medicine & Surgery' },
+      { title: 'Ayurvedacharya (B.A.M.S.)', desc: 'Bachelor of Ayurvedic Medicine & Surgery' },
     ],
     journeyTitle: 'Professional Background',
     journeyPlaceholder: '[PROFESSIONAL JOURNEY - to be confirmed by the doctor]',
@@ -354,9 +354,21 @@ export const en: Translations = {
       },
       {
         id: 'joint-digestive',
-        title: 'Joint & Muscle Care',
+        title: 'Joint, Muscle & Digestive Care',
         description:
-          'Ayurvedic consultation and supportive care for joint and muscle problems (knee joint pain, frozen shoulder, sciatica, spondylitis), evaluated individually by the doctor. Therapies include Snehana/Abhyanga, Swedana, Janubasti, Katibasti, Manya Basti, Prishthabasti, and Patrapinda/Churna Pindaswedana.',
+          'Ayurvedic consultation and supportive care for knee joint pain, frozen shoulder, tingling/numbness in hands and feet, sciatica, spondylitis, neck/lower back discomfort, and acidity (Amlapitta), evaluated individually by the doctor. Therapies include Snehana/Abhyanga, Swedana, Janubasti, Katibasti, Manya Basti, Prishthabasti, and Patrapinda/Churna Pindaswedana.',
+      },
+      {
+        id: 'agnikarma-viddhakarma',
+        title: 'Agnikarma & Viddhakarma',
+        description:
+          'Classical Ayurvedic para-surgical procedures (Agnikarma and Viddhakarma) advised selectively after doctor evaluation for localised joint, shoulder, neck, back, and nerve-related discomfort.',
+      },
+      {
+        id: 'garbhasanskar-wellness',
+        title: 'Garbhasanskar, Women’s & Child Wellness',
+        description:
+          'Holistic Ayurvedic consultations for women’s health, child wellness, Garbhasanskar guidance, and daily routines supporting children’s focus and concentration.',
       },
     ],
     bottomCtaTitle: 'Find the Right Care for You',
@@ -397,7 +409,7 @@ export const en: Translations = {
       'Details are sent directly via WhatsApp and are not stored in any website database.',
     whyBookTitle: 'Why Book With Us?',
     whyBookReasons: [
-      'Consultation with Dr. Bhushan Bhure (B.A.M.S.)',
+      'Consultation with Dr. Bhushan Bhure (Ayurvedacharya, B.A.M.S.)',
       'Personalised Ayurvedic & Panchakarma assessment',
       'Holistic focus on prevention, diet & lifestyle',
       '2 convenient branches across Nashik',

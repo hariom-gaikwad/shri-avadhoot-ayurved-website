@@ -3,7 +3,7 @@ import { SITE_URL } from '@/lib/constants';
 
 const title = 'About Dr. Bhushan Bhure | Ayurvedic Doctor in Nashik';
 const description =
-  'Dr. Bhushan Bhure (B.A.M.S.) at Shri Avadhoot Ayurved Clinic & Panchakarma Center, Nashik.';
+  'Dr. Bhushan Bhure (Ayurvedacharya, B.A.M.S.) at Shri Avadhoot Ayurved Clinic & Panchakarma Center, Nashik.';
 
 export const metadata: Metadata = {
   title,

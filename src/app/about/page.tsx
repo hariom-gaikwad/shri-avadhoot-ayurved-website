@@ -138,23 +138,17 @@ export default function AboutPage() {
                   </p>
                 </div>
 
-                <div className="flex items-center gap-3 bg-white rounded-xl px-4 py-3 border border-dashed border-green-300">
+                <div className="flex items-center gap-3 bg-white rounded-xl px-4 py-3 border border-green-200">
                   <FaBriefcase className="text-green-700 shrink-0" aria-hidden="true" />
                   <p className="text-sm text-gray-800">
                     <span className="font-semibold text-green-900">
                       {t.about.experienceLabel}
                     </span>{' '}
-                    <span className="text-gray-700 italic">
-                      {DOCTOR.experiencePlaceholder}
+                    <span className="text-gray-800 font-medium">
+                      {t.about.experienceValue}
                     </span>
                   </p>
                 </div>
-              </div>
-
-              <div className="bg-white/85 rounded-xl p-4 border border-dashed border-green-300 mb-6">
-                <p className="text-gray-700 text-sm italic leading-relaxed">
-                  {t.about.bioPlaceholder}
-                </p>
               </div>
 
               <div className="flex flex-wrap gap-3">
@@ -172,31 +166,6 @@ export default function AboutPage() {
               </div>
             </motion.div>
           </motion.div>
-        </div>
-      </section>
-
-      {/* ============================================================ */}
-      {/*  PROFESSIONAL BACKGROUND & MEMBERSHIPS (Placeholders)         */}
-      {/* ============================================================ */}
-      <section className="bg-white py-16 md:py-20">
-        <div className="max-w-4xl mx-auto px-4 space-y-12">
-          <div>
-            <SectionHeading title={t.about.journeyTitle} />
-            <div className="bg-[#FFFDE7] rounded-2xl p-6 border border-dashed border-green-300 text-center">
-              <p className="text-gray-700 text-sm md:text-base italic">
-                {t.about.journeyPlaceholder}
-              </p>
-            </div>
-          </div>
-
-          <div>
-            <SectionHeading title={t.about.membershipsTitle} />
-            <div className="bg-[#FFFDE7] rounded-2xl p-6 border border-dashed border-green-300 text-center">
-              <p className="text-gray-700 text-sm md:text-base italic">
-                {DOCTOR.membershipsPlaceholder}
-              </p>
-            </div>
-          </div>
         </div>
       </section>
 

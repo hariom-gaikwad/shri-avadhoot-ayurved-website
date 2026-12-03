@@ -68,15 +68,15 @@ export const REGISTRATION_NUMBER = "I 50228 A";
 
 export const DOCTOR: DoctorInfo = {
   name: "Dr. Bhushan Bhure",
-  qualifications: "B.A.M.S.",
+  qualifications: "Ayurvedacharya (B.A.M.S.)",
   qualificationsFull: [
-    "B.A.M.S. (Bachelor of Ayurvedic Medicine & Surgery)",
+    "Ayurvedacharya (B.A.M.S. — Bachelor of Ayurvedic Medicine & Surgery)",
   ],
   registrationNumber: REGISTRATION_NUMBER,
-  experiencePlaceholder: "[YEARS OF EXPERIENCE - to be confirmed by the doctor]",
+  experiencePlaceholder: "19 Years of Experience",
   membershipsPlaceholder: "[MEMBERSHIPS]",
   image: "/images/doctor.jpg",
-  bio: "Dr. Bhushan Bhure (B.A.M.S.).",
+  bio: "Dr. Bhushan Bhure (Ayurvedacharya, B.A.M.S.).",
 };
 
 // ===== Contact Info (Single Source of Truth) =====
