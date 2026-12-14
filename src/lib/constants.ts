@@ -88,8 +88,9 @@ export const PHONE_SECONDARY_DISPLAY = "+91 99238 88431";
 export const PHONE_PRIMARY_FORMATTED = "99238 88431";
 export const PHONE_SECONDARY_FORMATTED = "99238 88431";
 
-// TODO: Confirm official WhatsApp number — do not use 9923888431 for WhatsApp until confirmed.
-export const WHATSAPP_NUMBER = "918329960935";
+export const WHATSAPP_PHONE = "8767710381";
+export const WHATSAPP_PHONE_DISPLAY = "+91 87677 10381";
+export const WHATSAPP_NUMBER = `91${WHATSAPP_PHONE}`;
 export const WHATSAPP_BASE_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
 export const WHATSAPP_URL = `${WHATSAPP_BASE_URL}?text=${encodeURIComponent(
   "Namaste, I would like to book an appointment at Shri Avadhoot Ayurved Clinic."

@@ -3,7 +3,6 @@
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import {
-  FaUserMd,
   FaGraduationCap,
   FaLeaf,
   FaBookMedical,
@@ -12,7 +11,6 @@ import {
   FaBriefcase,
 } from 'react-icons/fa';
 import { GiLotus } from 'react-icons/gi';
-import SectionHeading from '@/components/SectionHeading';
 import BookAppointmentButton from '@/components/BookAppointmentButton';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 import { DOCTOR } from '@/lib/constants';
