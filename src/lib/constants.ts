@@ -79,6 +79,14 @@ export const DOCTOR: DoctorInfo = {
   bio: "Dr. Bhushan Bhure (Ayurvedacharya, B.A.M.S.).",
 };
 
+// TODO: Replace remaining placeholders with confirmed consulting doctor details
+export const CONSULTING_DOCTOR = {
+  name: "Dr. Mrs. Jayshri Bhure",
+  qualifications: "Ayurvedacharya",
+  registrationNumber: "[CONSULTING DOCTOR REGISTRATION NUMBER]",
+  experience: "[CONSULTING DOCTOR EXPERIENCE]",
+};
+
 // ===== Contact Info (Single Source of Truth) =====
 
 export const PHONE_PRIMARY = "9923888431";

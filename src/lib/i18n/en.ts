@@ -109,6 +109,9 @@ export const en: Translations = {
     journeyPlaceholder: '[PROFESSIONAL JOURNEY - to be confirmed by the doctor]',
     membershipsTitle: 'Memberships',
     membershipsPlaceholder: '[MEMBERSHIPS]',
+    consultingDoctorTitle: 'Consulting Doctor',
+    consultingDoctorSubtitle: 'Associate Ayurvedic Physician',
+    consultingDoctorPhotoPlaceholder: '[CONSULTING DOCTOR PHOTO]',
     ctaTitle: 'Book a Consultation',
     ctaSubtitle:
       'Schedule a consultation with Dr. Bhushan Bhure at our Dindori Road or Gangapur Road clinic in Nashik.',

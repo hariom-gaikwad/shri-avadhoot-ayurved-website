@@ -79,6 +79,9 @@ export interface Translations {
     journeyPlaceholder: string;
     membershipsTitle: string;
     membershipsPlaceholder: string;
+    consultingDoctorTitle: string;
+    consultingDoctorSubtitle: string;
+    consultingDoctorPhotoPlaceholder: string;
     ctaTitle: string;
     ctaSubtitle: string;
   };

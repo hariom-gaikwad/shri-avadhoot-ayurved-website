@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import {
+  FaUserMd,
   FaGraduationCap,
   FaLeaf,
   FaBookMedical,
@@ -13,7 +14,7 @@ import {
 import { GiLotus } from 'react-icons/gi';
 import BookAppointmentButton from '@/components/BookAppointmentButton';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
-import { DOCTOR } from '@/lib/constants';
+import { CONSULTING_DOCTOR, DOCTOR } from '@/lib/constants';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 16 },
@@ -164,6 +165,58 @@ export default function AboutPage() {
               </div>
             </motion.div>
           </motion.div>
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/*  CONSULTING DOCTOR                                            */}
+      {/* ============================================================ */}
+      <section className="bg-white py-14 md:py-20 border-t border-green-100">
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="text-center mb-10">
+            <p className="text-amber-800 font-semibold tracking-wide uppercase text-xs mb-2">
+              {t.about.consultingDoctorSubtitle}
+            </p>
+            <h2 className="text-2xl md:text-3xl font-bold text-[#1B5E20]">
+              {t.about.consultingDoctorTitle}
+            </h2>
+          </div>
+
+          <div className="bg-[#FFFDE7] rounded-2xl p-6 md:p-8 border border-green-200 shadow-sm flex flex-col sm:flex-row items-center gap-8">
+            <div className="w-36 h-44 rounded-xl bg-[#E8F5E9] border-2 border-dashed border-green-300 flex flex-col items-center justify-center p-4 text-center shrink-0">
+              <FaUserMd className="text-4xl text-[#2E7D32] mb-2" aria-hidden="true" />
+              <p className="text-xs text-[#1B5E20]/80">
+                {t.about.consultingDoctorPhotoPlaceholder}
+              </p>
+            </div>
+
+            <div className="flex-1 w-full space-y-3 text-center sm:text-left">
+              <h3 className="text-xl md:text-2xl font-bold text-[#1B5E20]">
+                {CONSULTING_DOCTOR.name}
+              </h3>
+              <p className="text-[#2E7D32] font-semibold text-base">
+                {CONSULTING_DOCTOR.qualifications}
+              </p>
+              <div className="space-y-2 pt-2">
+                <p className="text-sm text-gray-800">
+                  <span className="font-semibold text-green-900">
+                    {t.about.registrationLabel}
+                  </span>{' '}
+                  <span className="font-mono text-amber-900">
+                    {CONSULTING_DOCTOR.registrationNumber}
+                  </span>
+                </p>
+                <p className="text-sm text-gray-800">
+                  <span className="font-semibold text-green-900">
+                    {t.about.experienceLabel}
+                  </span>{' '}
+                  <span className="text-gray-700">
+                    {CONSULTING_DOCTOR.experience}
+                  </span>
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

@@ -116,6 +116,9 @@ export const mr: Translations = {
     journeyPlaceholder: '[PROFESSIONAL JOURNEY - डॉक्टरांकडून निश्चित करणे बाकी]',
     membershipsTitle: 'सदस्यत्व',
     membershipsPlaceholder: '[MEMBERSHIPS]',
+    consultingDoctorTitle: 'सल्लागार डॉक्टर',
+    consultingDoctorSubtitle: 'सहयोगी आयुर्वेदिक चिकित्सक',
+    consultingDoctorPhotoPlaceholder: '[CONSULTING DOCTOR PHOTO]',
     ctaTitle: 'अपॉइंटमेंट बुक करा',
     ctaSubtitle:
       'नाशिकमधील दिंडोरी रोड किंवा गंगापूर रोड क्लिनिकमध्ये डॉ. भूषण भुरे यांची वेळ निश्चित करा.',
