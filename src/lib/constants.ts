@@ -83,8 +83,6 @@ export const DOCTOR: DoctorInfo = {
 export const CONSULTING_DOCTOR = {
   name: "Dr. Mrs. Jayshri Bhure",
   qualifications: "Ayurvedacharya",
-  registrationNumber: "[CONSULTING DOCTOR REGISTRATION NUMBER]",
-  experience: "[CONSULTING DOCTOR EXPERIENCE]",
 };
 
 // ===== Contact Info (Single Source of Truth) =====

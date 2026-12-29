@@ -197,24 +197,6 @@ export default function AboutPage() {
               <p className="text-[#2E7D32] font-semibold text-base">
                 {CONSULTING_DOCTOR.qualifications}
               </p>
-              <div className="space-y-2 pt-2">
-                <p className="text-sm text-gray-800">
-                  <span className="font-semibold text-green-900">
-                    {t.about.registrationLabel}
-                  </span>{' '}
-                  <span className="font-mono text-amber-900">
-                    {CONSULTING_DOCTOR.registrationNumber}
-                  </span>
-                </p>
-                <p className="text-sm text-gray-800">
-                  <span className="font-semibold text-green-900">
-                    {t.about.experienceLabel}
-                  </span>{' '}
-                  <span className="text-gray-700">
-                    {CONSULTING_DOCTOR.experience}
-                  </span>
-                </p>
-              </div>
             </div>
           </div>
         </div>
